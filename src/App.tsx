@@ -219,7 +219,8 @@ export default function App() {
   const handleLogin = async () => {
     const provider = new GoogleAuthProvider();
     provider.setCustomParameters({
-      prompt: 'select_account'
+      prompt: 'select_account',
+      client_id: '117716717865-jf08smkha41iqfh3bi4tmoflncr503eh.apps.googleusercontent.com'
     });
     
     // Add common scopes
